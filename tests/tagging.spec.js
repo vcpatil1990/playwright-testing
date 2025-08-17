@@ -1,0 +1,18 @@
+const { test, expect } = require('@playwright/test');
+
+test('Test1@sanity', async ({ page }) => {
+    console.log('This is test 1....');
+})
+test('Test2@sanity', async ({ page }) => {
+    console.log('This is test 2....');
+})
+
+test('Test3@smoke', async ({ page }) => {
+    console.log('This is test 3....');
+})
+test('Test4@smoke', async ({ page }) => {
+    console.log('This is test 4....');
+})
+test('Test4@smoke@reg', async ({ page }) => {
+    console.log('This is test 4....');
+})

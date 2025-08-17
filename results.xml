@@ -1,0 +1,28 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="6.982723">
+<testsuite name="reporter.spec.js" timestamp="2025-07-26T03:35:47.354Z" hostname="chromium" tests="4" failures="0" skipped="0" time="4.78" errors="0">
+<testcase name="Test1" classname="reporter.spec.js" time="0.466">
+<system-out>
+<![CDATA[This is test 1....
+]]>
+</system-out>
+</testcase>
+<testcase name="Test2" classname="reporter.spec.js" time="0.114">
+<system-out>
+<![CDATA[This is test 2....
+]]>
+</system-out>
+</testcase>
+<testcase name="Test3" classname="reporter.spec.js" time="0.08">
+<system-out>
+<![CDATA[This is test 3....
+]]>
+</system-out>
+</testcase>
+<testcase name="Test4" classname="reporter.spec.js" time="4.12">
+<system-out>
+<![CDATA[Page title is  STORE
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
